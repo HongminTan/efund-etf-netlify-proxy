@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://118.178.225.122:18768/api/:splat"
+  status = 200
+  force = true
